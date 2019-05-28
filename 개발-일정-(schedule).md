@@ -1,1 +1,4 @@
-개발 일정 (schedule)
+- 1 day : (front) page out-line 퍼블리시, router 적용
+- 2 day : (front) ui에 필요한 component 작성()
+- 3 day : (front) ui에 필요한 component 작성(2)
+- 3 day : (front) redux 적용, model 설계 및 작성
