@@ -1,4 +1,7 @@
-- 1 day : (front) page out-line 퍼블리시, router 적용
+- 1 day : (front) page ui 작성, router 적용
 - 2 day : (front) ui에 필요한 component 작성()
 - 3 day : (front) ui에 필요한 component 작성(2)
-- 3 day : (front) redux 적용, model 설계 및 작성
+- 4 day : (front) redux 적용, model 설계 및 작성
+- 5 day : (back) 프로젝트 초기화, 회원가입 / 탈퇴 / 로그인 로직 작성
+- 6 day : (back) 블로그 CRUD, 블로그 댓글 CRUD
+- 7 day : (back) 페이지 별로 요청 데이터 응답해주기
