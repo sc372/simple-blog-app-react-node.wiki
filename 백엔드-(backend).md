@@ -4,11 +4,11 @@
 - typescript
 - postgresql
 - typeorm
+- jwt
 - typeDI
 - routing-controller
 - winston logger
 
 ## 특징 (feature)
-- jwt
 - OOP
 - Mango framework
