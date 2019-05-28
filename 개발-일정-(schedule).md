@@ -1,4 +1,4 @@
-- 1 day : (front) page ui 작성, router 적용
+- 1 day : (front) page, layout ui 작성, router 적용
 - 2 day : (front) ui에 필요한 component 작성(1)
 - 3 day : (front) ui에 필요한 component 작성(2)
 - 4 day : (front) redux 적용, model 설계 및 작성
