@@ -1,1 +1,0 @@
-핵심 기능 (core feature)
