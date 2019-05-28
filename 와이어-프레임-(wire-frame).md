@@ -1,1 +1,1 @@
-wire frame
+![메인 페이지](https://raw.githubusercontent.com/sc372/simple-blog-app-react-node/master/static/01_%EA%B8%B0%EB%B3%B8%20%EB%A9%94%EC%9D%B8%20%ED%99%94%EB%A9%B4.png)
