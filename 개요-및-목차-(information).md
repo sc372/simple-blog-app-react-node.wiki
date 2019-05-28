@@ -1,7 +1,0 @@
-- 요구사항 (requirements)
-- 개발 일정 (schedule)
-- 핵심 기능 (core feature)
-- 와이어 프레임 (wire frame)
-- 데이터 모델링 (data modeling)
-- 프론트엔드 (rontend)
-- 백엔드 (backend)
