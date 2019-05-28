@@ -1,1 +1,2 @@
-데이터 모델링 (data modeling)
+## simple-blog erd
+![simple-blog erd](https://github.com/sc372/simple-blog-app-react-node/blob/master/static/simple-blog-erd.png)
