@@ -10,7 +10,7 @@
 - [redux (v.4.0.1)](https://github.com/reduxjs/redux) : 상태관리 라이브러리
 - [redux-sagas (v.1.0.2)](https://github.com/redux-saga/redux-saga) : 사이드 이펙트 코드를 효과적으로 작성할 수 있는 도구
 - [sass](https://sass-lang.com/) : 구조적으로 css 사용 가능
-- [ramda.js](https://ramdajs.com/) : collection을 핸들링을 돕는 함수형 라이브러리
+- [ramda.js](https://ramdajs.com/) : collection 핸들링을 돕는 함수형 라이브러리
 - [moment (v.2.24.0)](https://momentjs.com/) : 시간 관련 포맷 도구
 - [axios (v.0.19.0)](https://github.com/axios/axios) : http 통신을 위한 도구
 
@@ -62,7 +62,7 @@
 
 ## 주요 특징 및 회고 (feature & retrospective)
 
-- 정적분석도구(typescript, eslint, prettier 의 강력한 정적 분석으로 실수를 줄일 수 있었다.
+- 정적분석도구(typescript, eslint, prettier) 의 강력한 정적 분석으로 실수를 줄일 수 있었다.
 
 - [pure component](https://medium.com/@async3619/when-to-use-component-or-purecomponent-b810897a19a2) 를 거의 전부 구현(antd 의 의존성으로 modal에서의 폼 제외) 하였다. pure component 특징인 얕은 비교와 렌더링 을 최소화 할 수 있는 장점을 최대로 활용하기 위해서 였다. 과정 중에 렌더링과 비동기 로직과의 핸들링에 어려움이 있었다. [react hooks](https://velog.io/@velopert/react-hooks) 를 활용 하여 대안을 찾아 나갔다.
 
