@@ -48,7 +48,7 @@
 │ 	├── PrivateGuard.tsx 		      : route guard 핸들러
 │ 	├── react-app-env.d.ts 		      : CRA 를 통해 만들어진 환경변수 정의 하는 파일로 추측됨(미사용)
 │ 	├── Root.tsx 			      : redux store wrapping
-│ 	├── serviceWorker.ts 		      : 브라우저 외부에서 다양한 기능들을 활용할 수 있도록 돕는 기능                     
+│ 	└── serviceWorker.ts 		      : 브라우저 외부에서 다양한 기능들을 활용할 수 있도록 돕는 기능                     
 ├── typings                                   : type 정의
 ├── .env				      : 환경 변수 정의
 ├── .eslintrc.js			      : eslint 설정
