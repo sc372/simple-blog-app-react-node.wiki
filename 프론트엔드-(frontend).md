@@ -11,6 +11,8 @@
 - [redux-sagas (v.1.0.2)](https://github.com/redux-saga/redux-saga) : 사이드 이펙트 코드를 효과적으로 작성할 수 있는 도구
 - [sass](https://sass-lang.com/) : 구조적으로 css 사용 가능
 - [ramda.js](https://ramdajs.com/) : collection을 핸들링을 돕는 함수형 라이브러리
+- [moment (v.2.24.0)](https://momentjs.com/) : 시간 관련 포맷 도구
+- [axios (v.0.19.0)](https://github.com/axios/axios) : http 통신을 위한 도구
 
 ### 정적 분석 (static analysis)
 
@@ -24,8 +26,6 @@
 - [react-cropper (v.1.2.0)](https://github.com/roadmanfong/react-cropper) : 이미지 사이즈 조절
 - [react-infinite-scroll-component (v.4.5.2)](https://github.com/ankeetmaini/react-infinite-scroll-component) : 무한 스크롤
 - [react-quill (v.1.3.3)](https://github.com/zenoamaro/react-quill) : 텍스트 에디터
-- [moment (v.2.24.0)](https://momentjs.com/) : 시간 관련 포맷 도구
-- [axios (v.0.19.0)](https://github.com/axios/axios) : http 통신을 위한 도구
 - [react-responsive (v.6.1.2)](https://github.com/contra/react-responsive) : css 없이 screen size 핸들링 도구
 
 ## 프로젝트 설계도 (project tree)
