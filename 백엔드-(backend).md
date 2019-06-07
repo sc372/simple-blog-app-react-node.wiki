@@ -42,9 +42,9 @@
 │ 	├── handlers 			                           
 │ 	│ 	├── api_error.handler.ts      : api error 핸들링 객체
 │ 	│ 	└── api_response.handler.ts   : api 응답 핸들링 객체
-│ 	├── helpers 			      : page 파일들  
+│ 	├── helpers  
 │ 	│ 	├── authorization_check...    : auth 체크 객체
-│ 	│ 	└── current_user_check...     : jwt decoding 을 통해 사용자 확인 객체                   
+│ 	│ 	└── current_user_check...     : jwt decode 를 통해 사용자 확인 객체                   
 │ 	├── logger 			      :                       
 │ 	│ 	└── logger.service.ts         : winston logger 객체
 │ 	├── middleware 			      
